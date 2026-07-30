@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" role="img" aria-label="오른쪽을 향한 흰색 벤츠 세단">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9dde1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfe8f5"/>
+      <stop offset="1" stop-color="#27475a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M18 66c2-12 10-18 27-21l30-5 15-14h45l18 13 57 6c11 2 17 9 18 20l1 7c0 5-4 9-9 9H27c-7 0-11-5-10-11z" fill="url(#body)" stroke="#aeb4ba" stroke-width="2"/>
+    <path d="M77 40l7-8h39l10 8z" fill="#171d22"/>
+    <path d="M117 38l8-29h6l20 31" fill="url(#glass)" stroke="#d7e2e7" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M84 38V25c0-5 3-8 8-8h7c5 0 8 3 8 8v13zM106 38V24c0-5 3-8 8-8h7l-6 22z" fill="#343a3f" stroke="#171b1f" stroke-width="2"/>
+    <path d="M39 49h36M151 42h62M29 65h21M200 65h23" fill="none" stroke="#c4c9cd" stroke-width="3" stroke-linecap="round"/>
+    <path d="M78 44v28M135 44v28" fill="none" stroke="#b7bdc2" stroke-width="2"/>
+    <path d="M89 50h11M143 50h11" stroke="#8d949a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M216 51l9 4-1 8h-13z" fill="#f7fbff" stroke="#aeb4ba"/>
+    <path d="M22 54h13v8H19" fill="#e6493d"/>
+    <path d="M45 42c12-1 22-3 31-6" fill="none" stroke="#ebeff2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M151 46c23-1 44 1 65 6" fill="none" stroke="#eef1f2" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="55" cy="76" r="18" fill="#202327" stroke="#f2f2f2" stroke-width="3"/>
+    <circle cx="55" cy="76" r="9" fill="#aeb5bb" stroke="#eef1f2" stroke-width="3"/>
+    <circle cx="190" cy="76" r="18" fill="#202327" stroke="#f2f2f2" stroke-width="3"/>
+    <circle cx="190" cy="76" r="9" fill="#aeb5bb" stroke="#eef1f2" stroke-width="3"/>
+    <g transform="translate(211 58)" stroke="#555c62" stroke-width="1.5" fill="none">
+      <circle r="6"/>
+      <path d="M0-5v5l4 3M0 0l-4 3"/>
+    </g>
+  </g>
+</svg>
