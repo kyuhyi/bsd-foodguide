@@ -117,7 +117,7 @@ export default function Home() {
         }),
       });
       hotelMarker.bindPopup(
-        `<div class="map-popup hotel-popup"><img src="${baseCamp.image}" alt=""><b>${baseCamp.name}</b><span>🏨 ${baseCamp.label}</span><small>${baseCamp.address}</small><a href="${baseCamp.mapUrl}" target="_blank" rel="noreferrer">네이버지도 열기 ↗</a></div>`,
+        `<div class="map-popup hotel-popup"><img src="${baseCamp.image}" alt=""><b>${baseCamp.name}</b><span>🏨 ${baseCamp.label}</span><small>${baseCamp.address}</small><a href="${baseCamp.mapUrl}" target="_blank" rel="noreferrer">지도 상세 열기 ↗</a></div>`,
       );
       hotelMarker.addTo(layerGroup);
 
@@ -175,7 +175,7 @@ export default function Home() {
             }),
           });
           marker.bindPopup(
-            `<div class="map-popup"><img src="${item.image}" alt=""><b>${item.name}</b><span>${kindLabel[item.kind]} · ${item.time}</span><small>${item.menu}</small><a href="${item.mapUrl}" target="_blank" rel="noreferrer">네이버지도 열기 ↗</a></div>`,
+            `<div class="map-popup"><img src="${item.image}" alt=""><b>${item.name}</b><span>${kindLabel[item.kind]} · ${item.time}</span><small>${item.menu}</small><a href="${item.mapUrl}" target="_blank" rel="noreferrer">지도 상세 열기 ↗</a></div>`,
           );
           marker.addTo(layerGroup);
         });
@@ -488,7 +488,7 @@ function PlaceCard({ stop, compact = false }: { stop: Stop; compact?: boolean })
         {stop.warning && <p className="warning">⚠ {stop.warning}</p>}
         {stop.note && <p className="place-note">{stop.note}</p>}
         <div className="card-actions">
-          <a href={stop.mapUrl} target="_blank" rel="noreferrer">네이버지도 <span>↗</span></a>
+          <a href={stop.mapUrl} target="_blank" rel="noreferrer">지도 상세 <span>↗</span></a>
           {stop.phone.match(/^\d/) && <a href={`tel:${stop.phone.replace(/[^0-9]/g, "")}`}>전화하기 <span>☎</span></a>}
           {stop.source && <a href={stop.source} target="_blank" rel="noreferrer">정보 출처 <span>↗</span></a>}
         </div>
