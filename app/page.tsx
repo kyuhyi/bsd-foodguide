@@ -448,7 +448,7 @@ export default function Home() {
           <div className="notice-grid">
             <div><span>01</span><b>전화 한 통</b><p>개인 매장은 임시휴무와 재료 소진이 있을 수 있어요.</p></div>
             <div><span>02</span><b>월요일 휴무</b><p>동창갈비는 일요일 저녁, 치즈테마파크는 화요일로 배치했어요.</p></div>
-            <div><span>03</span><b>대게 주의</b><p>청해 붉은대게는 최신 영업 확인이 되지 않아 반드시 전화 확인이 필요해요.</p></div>
+            <div><span>03</span><b>대게 주의</b><p>기존 무한리필 매장은 확인되지 않아 킹스대게로 교체했어요. 가격과 재고는 전화로 확인하세요.</p></div>
           </div>
         </div>
         <div className="stamp-card">
